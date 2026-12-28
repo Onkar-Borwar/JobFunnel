@@ -17,8 +17,8 @@ PAGE = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JobFunnel</title>
-<meta name="description" content="Automated tool for scraping job postings into a single spreadsheet.">
+<title>JobFunnel (Archived)</title>
+<meta name="description" content="JobFunnel, a job-posting scraper, is archived and kept as a historical and educational artifact.">
 <style>
   :root {{ --bg:#f5f7fa; --fg:#1b2430; --muted:#5b6675; --brand:#1f6feb; --card:#ffffff; }}
   * {{ box-sizing:border-box; }}
@@ -30,6 +30,7 @@ PAGE = """<!doctype html>
   .version {{ color:var(--muted); font-size:0.95rem; }}
   section {{ background:var(--card); border:1px solid #dde3ea; border-radius:10px; padding:20px 24px; }}
   h2 {{ margin:0 0 8px; font-size:1.1rem; }}
+  .status {{ background:var(--fg); color:var(--bg); border-color:var(--fg); }}
   pre {{ background:var(--fg); color:var(--bg); padding:14px 16px; border-radius:8px; overflow-x:auto; margin:0; }}
   a {{ color:var(--brand); }}
   p {{ margin:0; }}
@@ -41,19 +42,28 @@ PAGE = """<!doctype html>
     <h1>JobFunnel</h1>
     <p class="version">Version {version}</p>
   </header>
-  <section>
-    <h2>What it does</h2>
-    <p>JobFunnel scrapes job postings from Indeed, Glassdoor and Monster, removes
-    duplicates, and collects them into a single CSV you can track over time.</p>
+  <section class="status" aria-labelledby="status-heading">
+    <h2 id="status-heading">Project status: Archived</h2>
+    <p>JobFunnel no longer works against today&apos;s job boards and is kept as a
+    historical and educational artifact. It is not maintained.</p>
   </section>
   <section>
-    <h2>Run it locally</h2>
-    <pre><code>pip install git+{repo}.git
-funnel load -s settings.yaml</code></pre>
+    <h2>What it did</h2>
+    <p>JobFunnel was a command-line tool that scraped job postings from Indeed,
+    Glassdoor and Monster, removed duplicates, and collected them into a single
+    CSV you could track over time.</p>
+  </section>
+  <section>
+    <h2>Why it&apos;s archived</h2>
+    <p>It was built when job boards served mostly static HTML with simple
+    pagination. Most have since moved to aggressive anti-automation and bot
+    detection. Rebuilding it on full browser automation would be too slow and
+    fragile to deliver the fast, one-shot CLI it was designed to be.</p>
   </section>
   <section>
     <h2>Source</h2>
-    <p><a href="{repo}">{repo}</a></p>
+    <p>The code and its history remain available for reference:
+    <a href="{repo}">{repo}</a></p>
   </section>
 </main>
 </body>

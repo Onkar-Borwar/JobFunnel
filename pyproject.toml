@@ -1,7 +1,7 @@
 [build-system]
 requires = ["setuptools>=75.1.0", "wheel"]
 build-backend = "setuptools.build_meta"
-
+Set "tool.vercel.entrypoint"
 [project]
 name = "JobFunnel"
 dynamic = ["version"]

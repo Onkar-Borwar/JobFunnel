@@ -65,6 +65,9 @@ exclude = ["tests", "docs", "images"]
 [tool.setuptools]
 include-package-data = true
 
+[tool.vercel]
+entrypoint = "app:app"
+
 [tool.pytest.ini_options]
 addopts = "--cov=jobfunnel"
 
